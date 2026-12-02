@@ -30,7 +30,7 @@ jobs:
           --output dist
           --config "$GITHUB_WORKSPACE/site.yml"
           --ignore-file "$GITHUB_WORKSPACE/.siteignore"
-          --base-url https://thedoctor15.github.io/Batman-Arkham-Modding-Wiki
+          --base-url https://wiki.arkhammodding.dev/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
