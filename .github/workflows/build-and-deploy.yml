@@ -1,3 +1,5 @@
+# https://www.geeksforgeeks.org/devops/run-python-script-in-github-actions/
+
 name: Python Script Workflow
 
 on:
@@ -20,7 +22,7 @@ jobs:
         run: pip install -r ./Builder/requirements.txt
       
       - name: Run Python script
-        run: python python.py
+        run: python build.py --input ../Pages/ --output dist --config site.yml --ignore-file .siteignore --base-url https://https://thedoctor15.github.io/Batman-Arkham-Modding-Wiki --serve
   deploy:
     needs: build
     runs-on: ubuntu-latest
