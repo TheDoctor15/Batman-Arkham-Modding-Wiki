@@ -26,7 +26,7 @@ jobs:
       - name: Run Python script
         run: python build.py --input ../Pages/ --output dist --config site.yml --ignore-file .siteignore --base-url https://https://thedoctor15.github.io/Batman-Arkham-Modding-Wiki --serve
   deploy:
-    needs: build
+    needs: run-python-script
     runs-on: ubuntu-latest
     environment:
       name: github-pages
