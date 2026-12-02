@@ -4,6 +4,6 @@
 #   !path        undo an earlier rule
 # A trailing slash means a whole directory. * and ? are wildcards.
 
-path: pages/batman-arkham-asylum/
-path: pages/batman-arkham-city-and-origins/
-path: pages/basics/
+path: batman-arkham-asylum/
+path: batman-arkham-city-and-origins/
+path: basics/
