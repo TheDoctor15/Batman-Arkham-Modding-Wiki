@@ -1,0 +1,4 @@
+markdown-it-py>=3.0
+Pygments>=2.16
+beautifulsoup4>=4.13
+PyYAML>=6.0

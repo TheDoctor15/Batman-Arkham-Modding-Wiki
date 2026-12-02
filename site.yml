@@ -1,0 +1,11 @@
+name: "Batman: Arkham Modding Wiki"
+default_theme: system        # system, light or dark
+header_links:
+  - title: Discord
+    href: discord.md
+colors:
+  accent_light: "#ff7b19"
+  accent_dark: "#ff7b19"
+# logo: .gitbook/assets/logo.png        # add your logo file, then uncomment
+# logo_dark: .gitbook/assets/logo-dark.png
+last_updated: false          # true only if git history has real per-page dates
