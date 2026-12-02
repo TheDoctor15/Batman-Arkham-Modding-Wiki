@@ -6,7 +6,7 @@ This page is about `Batman_BM3_V2_Materials\Materials\Batman_BM3_V2_Lacquered_Ma
 
 Its intended purpose and main use is for lacquered materials. It works by having the (fake) anisotropic highlights go on an under layer normal, while the main specular highlights and lacquered fresnel go on the top layer normal.
 
-![](<../../../.gitbook/assets/image (29).png>)![](<../../../.gitbook/assets/image (30).png>)![](<../../../.gitbook/assets/image (32).png>)
+![](<../../../.gitbook/assets/image (29).png>) ![](<../../../.gitbook/assets/image (30).png>) ![](<../../../.gitbook/assets/image (31).png>)
 
 {% hint style="warning" %}
 ## **Normal\_Map\_Lacquer uses a BC5 Texture Sampler**
@@ -49,7 +49,7 @@ A value of 1 in the mask will correspond to **fake aniso orientation2**.
 
 Also example of anisotropy with different normals:
 
-<div><figure><img src="../../../.gitbook/assets/image (34).png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (33).png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (35).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/image (33).png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (32).png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (34).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ***
 

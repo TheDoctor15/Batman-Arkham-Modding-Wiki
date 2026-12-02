@@ -2,7 +2,7 @@
 
 In this guide you will learn how to make kneepads, we will be looking at the kneepads for the [Batman: Arkham Shadow](https://www.nexusmods.com/batmanarkhamknight/mods/2063) suit mod made by TheDoctor and [Kbachani](https://next.nexusmods.com/profile/kbachani).
 
-<figure><img src="../../../.gitbook/assets/image (47).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
 
 Do note that this guide is not definitive, it can be different for the type of pad you want to make. This guide only provides an example.
 
@@ -26,7 +26,7 @@ Keep these angles in mind for now.
 
 ## Setting up the mesh
 
-Setting up the mesh is very easy, one just needs to place a bone that points perpendicular from the legs at the center of rotation of the kneepad. In this guide the bone is a child of the calf bone. \
+Setting up the mesh is very easy, one just needs to place a bone that points perpendicular from the legs at the center of rotation of the kneepad. In this guide the bone is a child of the calf bone.\
 To be specific the Arkham Shadow suit mod repurposes the BM\_bone\_L\_shin\_01 bone and its parent.\
 Then rig the non flexible parts of the pad to that bone.
 
@@ -57,18 +57,18 @@ We will start with the **SourceRange**:\
 Our value for **Min** will be `0.0`, because it is where our range starts and our default circumstance.\
 Our value for Max can simply be set to `90.0` because we are basing our motion on when the calf is perpendicular to the thigh.
 
-For this specific kneepad we do not need to clamp the range because we want the pad to rotate the full positive range so **ClampToMax** will not be necessary. The calf bone will never rotate towards the negative range (smaller then 0 degrees) so **ClampToMin** will also not really be needed. however if you want to be safe you can set the **ClampToMin** bool to 1 to ensure that no weird animation issues like ragdolling cause issues.&#x20;
+For this specific kneepad we do not need to clamp the range because we want the pad to rotate the full positive range so **ClampToMax** will not be necessary. The calf bone will never rotate towards the negative range (smaller then 0 degrees) so **ClampToMin** will also not really be needed. however if you want to be safe you can set the **ClampToMin** bool to 1 to ensure that no weird animation issues like ragdolling cause issues.
 
 #### Destination
 
 Figuring out the **DestinationRange** goes the same way:\
 In the default circumstances the pad will not be rotated so the value for **Min** will be `0.0`.\
-Then for our **Max** value we can  easily use `22.5` because we defined 90 degrees in the SourceRange.
+Then for our **Max** value we can easily use `22.5` because we defined 90 degrees in the SourceRange.
 
 ### A different method for setting the ranges
 
 This might be concidered a more mathematical aproach but can be preferable.\
-The method looks at the full range of motion of the pad. So instead of the previous SourceRange of 0 to 90 degrees we are looking at 0 to 360 degrees. Which we then place in a 0 to 1 degree range.&#x20;
+The method looks at the full range of motion of the pad. So instead of the previous SourceRange of 0 to 90 degrees we are looking at 0 to 360 degrees. Which we then place in a 0 to 1 degree range.
 
 This is handy because the SourceRange is already 0 to 1 degrees. So only the destination range has to be set. Which we can figure out like this:
 
@@ -82,7 +82,7 @@ Exactly this is seen in the feed constraints of the kneepads for the Batman Arkh
 
 This is the feed constraint for the left kneepad in the Batman Arkham Shadow suit mod made by TheDoctor and Kbachani:
 
-<figure><img src="../../../.gitbook/assets/image (59).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (57).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -90,16 +90,13 @@ This is the feed constraint for the left kneepad in the Batman Arkham Shadow sui
 
 Now everything is done it should look like this: (Disabled vs enabled)
 
-<div><figure><img src="../../../.gitbook/assets/Screenshot 2025-11-11 004743 (1).png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/Screenshot 2025-11-11 004800 (1).png" alt=""><figcaption></figcaption></figure></div>
-
-
+<div><figure><img src="../../../.gitbook/assets/Screenshot 2025-11-11 004743.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/Screenshot 2025-11-11 004800.png" alt=""><figcaption></figcaption></figure></div>
 
 ### Whats next?
 
-What TheDoctor and Kbachani did is add a little translation to the pads so when the knee is bended the pad sticks out a bit more. \
-This is achieved using the same logic above but then for rotation to translation instead of rotation to rotation. Maybe a nice exercise for you to figure out yourself.&#x20;
+What TheDoctor and Kbachani did is add a little translation to the pads so when the knee is bended the pad sticks out a bit more.\
+This is achieved using the same logic above but then for rotation to translation instead of rotation to rotation. Maybe a nice exercise for you to figure out yourself.
 
 More translation on higher rotational values:
 
-<div><figure><img src="../../../.gitbook/assets/Screenshot 2025-11-11 004839 (1).png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/Screenshot 2025-11-11 005447.png" alt=""><figcaption></figcaption></figure></div>
-
+<div><figure><img src="../../../.gitbook/assets/Screenshot 2025-11-11 004839.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (46).png" alt=""><figcaption></figcaption></figure></div>

@@ -4,7 +4,7 @@ This page is about `Character_Shared_BM3\Materials\Batman_Eyeball_and_Teeth_Cine
 
 ***
 
-<figure><img src="../../../.gitbook/assets/Eye.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/eye.png" alt="" width="563"><figcaption></figcaption></figure>
 
 This material is quite special, this is because it is actually an Eye and Teeth material combined.\
 WBM's DLC skins use an outdated standalone teeth master, but Rocksteady's skins use the mentioned shared one.
@@ -19,9 +19,9 @@ This sub section is only necessary to follow if you use the same material for bo
 
 But first how does the game differenciate between the eye textures and teeth textures if they are both using the same mic?
 
-The white square in the screenshot below is the UV box. We see that the eyes fall inside the UV box, but the teeth do not. The teeth UV's are moved by -1 on the X axis.&#x20;
+The white square in the screenshot below is the UV box. We see that the eyes fall inside the UV box, but the teeth do not. The teeth UV's are moved by -1 on the X axis.
 
-<figure><img src="../../../.gitbook/assets/image (56).png" alt=""><figcaption><p>From pristine</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (54).png" alt=""><figcaption><p>From pristine</p></figcaption></figure>
 
 ## The Eyes
 
@@ -57,7 +57,7 @@ The white square in the screenshot below is the UV box. We see that the eyes fal
 
 ## The Lens
 
-The main reflectivity of the eye is given from the extruded translucent mesh (the lens) on top of the eyes. It uses fake emissive highlights driven by the **Glassy\_Reflection\_Intensity** parameter in order to give the eyeball a wet glossy.&#x20;
+The main reflectivity of the eye is given from the extruded translucent mesh (the lens) on top of the eyes. It uses fake emissive highlights driven by the **Glassy\_Reflection\_Intensity** parameter in order to give the eyeball a wet glossy.
 
 ***
 

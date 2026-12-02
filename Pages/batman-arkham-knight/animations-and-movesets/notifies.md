@@ -10,7 +10,7 @@ To use notifies simply open the **notifies** array. Add a new **AnimNotifyEvent*
 Set the **Time** property to when you want your notify to be played (in seconds).\
 Finally reference the your notify object, described below, in the **Notify** property.
 
-<figure><img src="../../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (70).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -29,15 +29,15 @@ The **CookedAndBackUpEventName** property is the reference as a string. It is no
 
 ### Particle notify
 
-The particle notify is of type `RAnimNotify_SpawnParticleFX`. \
+The particle notify is of type `RAnimNotify_SpawnParticleFX`.\
 The property referencing the particle is called **ParticleSystem** (offset 68) it references objects with type ParticleSystem.
 
-The enum **BoneOrSocket** allows for three inputs: BOSS\_Bone, BOSS\_Socket, BOSS\_MAX.\
+The enum **BoneOrSocket** allows for three inputs: BOSS\_Bone , BOSS\_Socket , BOSS\_MAX.\
 It does what its called. You can define if the spawn location of the particle is at a bone or socket.
 
 The property called **SocketName** (offset 58) allows as input the name of the socket or bone (depending on what you set the previous property at).
 
-The bool with offset 70 controls all the boolean properties, you can find these back in the descriptor. \
+The bool with offset 70 controls all the boolean properties, you can find these back in the descriptor.\
 You can read [here](../useful-knowledge/boolean-representation.md) about how booleans work in Arkham Knight.
 
 {% hint style="info" %}

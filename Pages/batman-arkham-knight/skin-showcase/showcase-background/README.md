@@ -11,13 +11,12 @@ This page will not be a guide onto how to fine tune it exactly as every showcase
 
 ## [TheArkhamDoctor's - Batman Arkham Shadow](https://www.nexusmods.com/batmanarkhamknight/mods/2063)
 
-By modifying the Showcase\_Ambient\_Background.upk, you can make the smoke and lights have a different color.&#x20;
+By modifying the Showcase\_Ambient\_Background.upk, you can make the smoke and lights have a different color.
 
-<figure><img src="../../../.gitbook/assets/image (57).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (55).png" alt=""><figcaption></figcaption></figure>
 
 ## [TheArkhamDoctor's - Bruce Wayne](https://www.nexusmods.com/batmanarkhamknight/mods/2469)
 
-By loading an aditional level alongside the character showcase you can add more levels. This showcase has been made by loading a modified Batpod showcase package.&#x20;
+By loading an aditional level alongside the character showcase you can add more levels. This showcase has been made by loading a modified Batpod showcase package.
 
-<figure><img src="../../../.gitbook/assets/image (58).png" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../../../.gitbook/assets/image (56).png" alt=""><figcaption></figcaption></figure>

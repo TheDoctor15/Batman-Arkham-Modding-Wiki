@@ -40,11 +40,11 @@ This wiki aims to learn you about the ins and outs of modding the Batman: Arkham
 
 ## Pages to check out
 
-Below you can find some pages that are definetly worth to check out&#x20;
+Below you can find some pages that are definetly worth to check out
 
 {% tabs fullWidth="false" %}
 {% tab title="Arkham Knight" %}
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h2>Shading</h2></td><td>Broaden your knowledge about Batman: Arkham Knight's material working.<br><br><br><br></td><td><a href=".gitbook/assets/image (46).png">image (46).png</a></td><td><a href="batman-arkham-knight/knights-shading/">knights-shading</a></td></tr><tr><td><h2>Meshes</h2></td><td>Things related to meshes will be here, from morphs to LOD's</td><td><a href=".gitbook/assets/image (14).png">image (14).png</a></td><td><a href="batman-arkham-knight/meshes/">meshes</a></td></tr><tr><td><h2>Skin Showcase</h2></td><td>Up your skin mod's Charachter Showcase with some easy tutorials and guides</td><td><a href=".gitbook/assets/image (58).png">image (58).png</a></td><td><a href="batman-arkham-knight/skin-showcase/">skin-showcase</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h2>Shading</h2></td><td>Broaden your knowledge about Batman: Arkham Knight's material working.<br><br><br><br></td><td><a href=".gitbook/assets/image (44).png">image (44).png</a></td><td><a href="batman-arkham-knight/knights-shading/">knights-shading</a></td></tr><tr><td><h2>Meshes</h2></td><td>Things related to meshes will be here, from morphs to LOD's</td><td><a href=".gitbook/assets/image (14).png">image (14).png</a></td><td><a href="batman-arkham-knight/meshes/">meshes</a></td></tr><tr><td><h2>Skin Showcase</h2></td><td>Up your skin mod's Charachter Showcase with some easy tutorials and guides</td><td><a href=".gitbook/assets/image (56).png">image (56).png</a></td><td><a href="batman-arkham-knight/skin-showcase/">skin-showcase</a></td></tr></tbody></table>
 {% endtab %}
 
 {% tab title="Arkham City" %}
@@ -59,4 +59,3 @@ Coming Soon
 Coming Soon
 {% endtab %}
 {% endtabs %}
-

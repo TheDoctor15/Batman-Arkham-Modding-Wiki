@@ -32,7 +32,7 @@ Lets look at this logic applied for lets say roughness.
 {% hint style="info" %}
 These aren't the universally best approaches, however this is a beginner friendly approach that gives you nice results.\
 \
-We assume that your `Metalicity_Multiplier`, `Roughness_Multiplier` and `Reflectivity_Multiplier` are all set to `1.0`&#x20;
+We assume that your `Metalicity_Multiplier`, `Roughness_Multiplier` and `Reflectivity_Multiplier` are all set to `1.0`
 {% endhint %}
 
 ### Red; Metalicity
@@ -43,7 +43,7 @@ This map does not decide how much light gets reflected. It just tells what acts 
 
 The best approach for making this map is by making the area's that are metal fully metallic (value of 1.0), everything else not (value of 0.0). Just like a mask.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (39).png" alt="" width="347"><figcaption><p>Example metalicity map</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (38).png" alt="" width="347"><figcaption><p>Example metalicity map</p></figcaption></figure></div>
 
 ### Green; Roughness
 
@@ -55,7 +55,7 @@ The higher the value the less smooth the surface becomes, which in turn reduces 
 
 The best approach for making this map is to make parts that you want more metalic/reflective to be less rough then parts you want to be fabric for example.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (40).png" alt="" width="345"><figcaption><p>Example roughness map</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (39).png" alt="" width="345"><figcaption><p>Example roughness map</p></figcaption></figure></div>
 
 ### Blue; Reflectivity
 
@@ -67,7 +67,7 @@ To get a physically accurate result you could make the whole channel a constant 
 However Arkham Knight relies heavily on it's reflectivity, this is why adding variations in your reflectivity map is recommended. For area's that should be metallic you could ideally increase the reflectivity to `1` to create PBR accurate metalicity for example.\
 And for a fabric surface decrease it.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (41).png" alt="" width="344"><figcaption><p>Example reflectivity / specularity map</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (40).png" alt="" width="344"><figcaption><p>Example reflectivity / specularity map</p></figcaption></figure></div>
 
 ***
 
@@ -84,4 +84,3 @@ Ofcourse the tips above isn't everything PBR has to offer. That's why it's highl
 
 * [https://www.a23d.co/blog/different-maps-in-pbr-textures](https://www.a23d.co/blog/different-maps-in-pbr-textures)
 * [https://www.artstation.com/blogs/luismesquita/jGXd/everything-about-pbr-textures-and-a-little-more-part-2](https://www.artstation.com/blogs/luismesquita/jGXd/everything-about-pbr-textures-and-a-little-more-part-2)
-

@@ -1,6 +1,6 @@
 ---
 description: Intermediate
-cover: ../../../../.gitbook/assets/image (73).png
+cover: ../../../../.gitbook/assets/image (67).png
 coverY: 0
 ---
 
@@ -11,10 +11,10 @@ coverY: 0
 Anisotropic highlights are specular highlights. Anisotropic surfaces produce asymmetrical specular highlights, which shift depending on the relation between view angle and light direction in a manner that corresponds with the direction of the surface geometry, whereas isometric surfaces create symmetrical highlights that behave roughly identical from all angles.
 
 Objects that have an isotropic surface, so produce symmetrical highlights, are for example perfect surfaces:\
-![](<../../../../.gitbook/assets/image (72).png>)
+![](<../../../../.gitbook/assets/image (66).png>)
 
 Objects that have an anisotropic surface, so produce anisotropic highlights, are for example brushed metal or satin fabrics:\
-![](<../../../../.gitbook/assets/image (73).png>)          ![](<../../../../.gitbook/assets/image (75).png>)
+![](<../../../../.gitbook/assets/image (67).png>) ![](<../../../../.gitbook/assets/image (68).png>)
 
 ***
 

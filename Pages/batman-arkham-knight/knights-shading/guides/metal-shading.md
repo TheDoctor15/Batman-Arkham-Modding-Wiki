@@ -1,5 +1,5 @@
 ---
-cover: ../../../.gitbook/assets/image (64).png
+cover: ../../../.gitbook/assets/image (62).png
 coverY: 243.38028169014083
 ---
 
@@ -13,8 +13,8 @@ For metals the base color becomes the specular color. Or in technical terms: the
 
 ### How to make metals look good in rain?
 
-Rain lowers the reflectivity value by alot. So to make sure your metals keep looking good in the rain you want to up the reflectivity value by alot. \
-"Wont this make my metals look bad?" No this is because reflectivity is clamped, the max value is `1.0`. \
+Rain lowers the reflectivity value by alot. So to make sure your metals keep looking good in the rain you want to up the reflectivity value by alot.\
+"Wont this make my metals look bad?" No this is because reflectivity is clamped, the max value is `1.0`.\
 A value as high as `4.0` is already enough.
 
 Make sure you decrease the values of the non metal parts in the R-map. Or section the metallic parts in your mesh.
