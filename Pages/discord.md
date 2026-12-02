@@ -7,13 +7,13 @@ coverY: 0
 
 # Discord
 
-Join Discord servers to ask questions to your fellow modders, see what the community is up to and to have a great time
+Join Discord servers to ask questions to your fellow modders, see what the community is up to and to have a great time. (The servers are ordered on activity)
 
-### <mark style="color:purple;">**Arkham Modding Facility**</mark>
+### <mark style="color:purple;">Arkham Workshop</mark>
 
-A place dedicated to modding the Batman: Arkham Games, for both mod-users and -creators alike.
+The new and active center hub for all things Arkham modding. Updates, releases, discussion, and more.
 
-{% embed url="https://discord.gg/u65yaAx" fullWidth="false" %}
+{% embed url="https://discord.gg/PWfPHNeGcs" %}
 
 ### <mark style="color:purple;">**Arkham Artwork**</mark>
 
@@ -21,3 +21,8 @@ A place dedicated to high-quality 2D and/or 3D artwork and mods for or related t
 
 {% embed url="https://discord.gg/YEGtPKcpPX" fullWidth="false" %}
 
+### <mark style="color:purple;">**Arkham Modding Facility**</mark>
+
+A place dedicated to modding the Batman: Arkham Games, for both mod-users and -creators alike.
+
+{% embed url="https://discord.gg/u65yaAx" fullWidth="false" %}
