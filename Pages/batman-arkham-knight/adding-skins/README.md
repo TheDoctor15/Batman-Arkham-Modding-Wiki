@@ -17,7 +17,7 @@ Explanations of everything written here can be found in that file.
 
 ## Choosing a base
 
-To start adding your own skins you need to use a couple base files. You can copy an exisitng DLC like new52 or&#x20;
+To start adding your own skins you need to use a couple base files. You can copy an exisitng DLC like new52, Pristine, Noel, etc or&#x20;
 
 ***
 
@@ -28,14 +28,14 @@ This is how your own mods folder structure should look like:
 ...\Batman Arkham Knight\DLC\\\<Numbered Folder>\\\<Mod Name>\\
 
 * [Config](./#config)\
-  •   BmGame.ini
+  • BmGame.ini
 * [CookedPCConsole](./#cookedpcconsole)\
-  •   [Playable\_\<Character>\_\<Name>\_SF.upk](./#playable)\
-  •   [Showcase\_\<Players/Characters>\_\<Name>](../skin-showcase/)\
-  •   [Showcase\_UI\_\<Item>\_SF](./#showcase-ui)
+  • [Playable\_\<Character>\_\<Name>\_SF.upk](./#playable)\
+  • [Showcase\_\<Players/Characters>\_\<Name>](../skin-showcase/)\
+  • [Showcase\_UI\_\<Item>\_SF](./#showcase-ui)
 * [Localization](./#localization)\
-  •   INT\
-  &#x20;     •   GFxUI.int
+  • INT\
+  • GFxUI.int
 
 ***
 
@@ -48,10 +48,10 @@ This file is used to configure how and where your character will appear in the s
 
 While nice to have, for most skin mods its unneunnecessary to utilize.\
 `HumanS` ,`HumanM` & `HumanL` should suffice for most character showcases, with S, M & L meaning Small, Medium & Large.\
-However if these don't suit your needs there are a range to choose from inside: \
-`"...\Batman Arkham Knight\BmGame\Config\DefaultGame.ini"`&#x20;
+However if these don't suit your needs there are a range to choose from inside:\
+`"...\Batman Arkham Knight\BmGame\Config\DefaultGame.ini"`
 
-If however you still can't find one that works for you, you can make a camera of your own.&#x20;
+If however you still can't find one that works for you, you can make a camera of your own.
 
 {% code title="Format example in BmConfig.ini" overflow="wrap" fullWidth="false" %}
 ```ini
@@ -59,9 +59,7 @@ If however you still can't find one that works for you, you can make a camera of
 ```
 {% endcode %}
 
-<table><thead><tr><th width="149.79998779296875">Property</th><th width="99.79998779296875">Type</th><th>Explanation</th></tr></thead><tbody><tr><td>Name</td><td>String</td><td>A unique name which gets referenced below, by an element in the ShowcaseItems list </td></tr><tr><td>VantagePosition</td><td>Vector3</td><td>An X,Y,Z position which the camera should be at while in vantage mode (ie. during UI navigation)</td></tr><tr><td>VantageLookAt</td><td>Vector3</td><td>An X,Y,Z position of the point that the camera should be looking at while in vantage mode (ie. during UI navigation)</td></tr><tr><td>VantageFOV</td><td>Float</td><td>The FOV of the camera while in vantage mode (ie. during UI navigation)</td></tr><tr><td>InspectHeights</td><td>Vector4</td><td>The minimum[X], default[Y], maximum[Z], and far[W] heights which the camera can look at while in inspect mode (ie. up close camera)</td></tr><tr><td>InspectAngles</td><td>Vector4</td><td>The camera pitch at the minimum height[X], the camera pitch at the maximum height[Y], and the starting camera yaw when first entering inspect mode[Z], far zoom angle - defaults to center of x &#x26; y [W]</td></tr><tr><td>InspectFOVs</td><td>vector3</td><td>The minimum[X], default[Y], and maximum[Z] zoom of the camera while in inspect mode (ie. up close camera)</td></tr><tr><td>InspectDistance</td><td>Float</td><td>The distance of the camera from the look at position in inspect mode, taking the height position, with the current pitch and yaw, and pushing out this distance from that point</td></tr></tbody></table>
-
-
+<table><thead><tr><th width="149.79998779296875">Property</th><th width="99.79998779296875">Type</th><th>Explanation</th></tr></thead><tbody><tr><td>Name</td><td>String</td><td>A unique name which gets referenced below, by an element in the ShowcaseItems list</td></tr><tr><td>VantagePosition</td><td>Vector3</td><td>An X,Y,Z position which the camera should be at while in vantage mode (ie. during UI navigation)</td></tr><tr><td>VantageLookAt</td><td>Vector3</td><td>An X,Y,Z position of the point that the camera should be looking at while in vantage mode (ie. during UI navigation)</td></tr><tr><td>VantageFOV</td><td>Float</td><td>The FOV of the camera while in vantage mode (ie. during UI navigation)</td></tr><tr><td>InspectHeights</td><td>Vector4</td><td>The minimum[X], default[Y], maximum[Z], and far[W] heights which the camera can look at while in inspect mode (ie. up close camera)</td></tr><tr><td>InspectAngles</td><td>Vector4</td><td>The camera pitch at the minimum height[X], the camera pitch at the maximum height[Y], and the starting camera yaw when first entering inspect mode[Z], far zoom angle - defaults to center of x &#x26; y [W]</td></tr><tr><td>InspectFOVs</td><td>vector3</td><td>The minimum[X], default[Y], and maximum[Z] zoom of the camera while in inspect mode (ie. up close camera)</td></tr><tr><td>InspectDistance</td><td>Float</td><td>The distance of the camera from the look at position in inspect mode, taking the height position, with the current pitch and yaw, and pushing out this distance from that point</td></tr></tbody></table>
 
 ### Showcase Items
 
@@ -73,7 +71,7 @@ These exist to add your character to the showcase menu. Necessary to make your s
 ```
 {% endcode %}
 
-<table><thead><tr><th width="100.199951171875">Property</th><th width="149.79998779296875">Type</th><th>Explanation</th></tr></thead><tbody><tr><td>Page</td><td>String</td><td>The name of the Tab which this showcase item appears on <br>Possible inputs are:<br>"Batmobiles", "Players", "Characters", "Vehicles"<br>While any other inputs can be used they often will not have proper icons. </td></tr><tr><td><br>Item</td><td>String</td><td>The unique name of this showcase item, which gets used for tracking, titles and descriptions ("$GFxUI.Showcase." + Item) and description ("$GFxUI.Showcase." + Item + "_Desc")</td></tr><tr><td>Skin</td><td>Optional, String</td><td>The package of a skin which is associated with this showcase item, which allows it to be selectable as a playable character skin<br>Which is the package name without _SF</td></tr><tr><td>Levels</td><td>String</td><td>A '|' delimited string of UMAPs which get loaded when this showcase item is highlighted.</td></tr><tr><td>Camera</td><td>String</td><td>The camera definition (<a href="./#camera">above</a>) which should be used when viewing this showcase item</td></tr><tr><td>SortIndex</td><td>Integer</td><td>The place in the tab where the item is placed.<br>Batmobiles: 0 - 99<br>Batman: 100 - 199<br>Robin: 200 - 299<br>Catwoman: 300 - 399<br>Nightwing: 400 - 499<br>Harley Quinn: 500 - 599<br>Red Hood: 600 - 699<br>Character Trophies: 1000</td></tr><tr><td>DLC</td><td>Boolean</td><td>Determines whether this item was purchased as DLC<br>When true a black exclamation mark with an orange box will be added to the top left corner of the ShowcaseUI</td></tr><tr><td>Unlocked</td><td>Boolean</td><td>Determines whether this item is unlocked</td></tr></tbody></table>
+<table><thead><tr><th width="100.199951171875">Property</th><th width="149.79998779296875">Type</th><th>Explanation</th></tr></thead><tbody><tr><td>Page</td><td>String</td><td>The name of the Tab which this showcase item appears on<br>Possible inputs are:<br>"Batmobiles", "Players", "Characters", "Vehicles"<br>While any other inputs can be used they often will not have proper icons.</td></tr><tr><td><br>Item</td><td>String</td><td>The unique name of this showcase item, which gets used for tracking, titles and descriptions ("$GFxUI.Showcase." + Item) and description ("$GFxUI.Showcase." + Item + "_Desc")</td></tr><tr><td>Skin</td><td>Optional, String</td><td>The package of a skin which is associated with this showcase item, which allows it to be selectable as a playable character skin<br>Which is the package name without _SF</td></tr><tr><td>Levels</td><td>String</td><td>A '|' delimited string of UMAPs which get loaded when this showcase item is highlighted.</td></tr><tr><td>Camera</td><td>String</td><td>The camera definition (<a href="./#camera">above</a>) which should be used when viewing this showcase item</td></tr><tr><td>SortIndex</td><td>Integer</td><td>The place in the tab where the item is placed.<br>Batmobiles: 0 - 99<br>Batman: 100 - 199<br>Robin: 200 - 299<br>Catwoman: 300 - 399<br>Nightwing: 400 - 499<br>Harley Quinn: 500 - 599<br>Red Hood: 600 - 699<br>Character Trophies: 1000</td></tr><tr><td>DLC</td><td>Boolean</td><td>Determines whether this item was purchased as DLC<br>When true a black exclamation mark with an orange box will be added to the top left corner of the ShowcaseUI</td></tr><tr><td>Unlocked</td><td>Boolean</td><td>Determines whether this item is unlocked</td></tr></tbody></table>
 
 ### Unified fomat example
 
@@ -132,13 +130,13 @@ The icon of your skin inside the showcase menu.
 
 ## Localization
 
-Localization is used to add a title and description to your showcase. It's recommended to have this, otherwise it will appear blank.&#x20;
+Localization is used to add a title and description to your showcase. It's recommended to have this, otherwise it will appear blank.
 
 Localization means adapting content for a specifc region, in this case its language.
 
 {% hint style="info" %}
 For all Localization possibilities take a peek inside this folder:\
-`"...\Batman Arkham Knight\BmGame\Localization"` \
+`"...\Batman Arkham Knight\BmGame\Localization"`\
 For the sake of this documentation only `[Showcase]` will be explained.
 {% endhint %}
 

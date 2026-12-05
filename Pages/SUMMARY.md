@@ -7,6 +7,10 @@
   * [Installing Mods](getting-started/installing-mods.md)
   * [Terminology](getting-started/terminology.md)
 
+## BmEngine
+
+* [Introduction](bmengine/introduction.md)
+
 ## Batman: Arkham Knight
 
 * [Useful Knowledge](batman-arkham-knight/useful-knowledge/README.md)
@@ -15,6 +19,7 @@
   * [UE3/UDK documentation](batman-arkham-knight/useful-knowledge/ue3-udk-documentation.md)
   * [Boolean representation](batman-arkham-knight/useful-knowledge/boolean-representation.md)
 * [Adding Skins](batman-arkham-knight/adding-skins/README.md)
+  * [Using the editor](batman-arkham-knight/adding-skins/using-the-editor.md)
   * [Naming](batman-arkham-knight/adding-skins/naming.md)
 * [Skin Showcase](batman-arkham-knight/skin-showcase/README.md)
   * [Showcase Pose](batman-arkham-knight/skin-showcase/showcase-pose.md)
@@ -43,6 +48,7 @@
   * [Notifies](batman-arkham-knight/animations-and-movesets/notifies.md)
   * [AutoStrikeList](batman-arkham-knight/animations-and-movesets/autostrikelist.md)
 * [Knight's Shading](batman-arkham-knight/knights-shading/README.md)
+  * [The shading model](batman-arkham-knight/knights-shading/the-shading-model.md)
   * [Concepts](batman-arkham-knight/knights-shading/concepts/README.md)
     * [For Your Interest](batman-arkham-knight/knights-shading/concepts/for-your-interest.md)
     * [R - Map](batman-arkham-knight/knights-shading/concepts/r-map.md)
